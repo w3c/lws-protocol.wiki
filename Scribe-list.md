@@ -22,6 +22,7 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Erich Bremer
 * Juan Caballero
 * Juan Cano de Benito
+* Dmitri Zagidulin
 * Sarven Capadisli
 * Pierre-Antoine Champin
 * Rémi Ceres
