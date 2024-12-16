@@ -26,6 +26,5 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Laurens Debackere
 * Eric Prud'hommeaux
 * Tobias Kaefer
-* Huw Diprose
 
 
