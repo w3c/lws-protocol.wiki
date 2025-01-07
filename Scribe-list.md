@@ -1,6 +1,5 @@
 This is list of active members of the Linked Web Storage working group, used to determine the scribe for working group meetings. In general, the next scribe will be taken from the top of the list. After each meeting, the scribe will be moved to the bottom of the list.
 
-* Benjamin Goering
 * Chris Needham
 * Jacopo Scazzosi
 * Ruben Taelman
@@ -13,7 +12,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Tim Berners-Lee
 * Christoph Braun
 * Erich Bremer
-* Juan Caballero
 * Juan Cano de Benito
 * Dmitri Zagidulin
 * Sarven Capadisli
