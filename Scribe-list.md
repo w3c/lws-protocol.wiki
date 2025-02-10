@@ -3,7 +3,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Benoit Alessandroni
 * Tim Berners-Lee
 * Christoph Braun
-* Erich Bremer
 * Juan Cano de Benito
 * Dmitri Zagidulin
 * Sarven Capadisli
@@ -24,5 +23,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Ruben Taelman
 * Ted Thibodeau, Jr
 * Ruben Verborgh
+* Erich Bremer
 
 
