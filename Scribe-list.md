@@ -3,7 +3,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Benoit Alessandroni
 * Christoph Braun
 * Dmitri Zagidulin
-* Pierre-Antoine Champin
 * Rémi Ceres
 * Fabien Gandon
 * Aaron Coburn
@@ -20,4 +19,5 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Ted Thibodeau, Jr
 * Erich Bremer
 * Sarven Capadisli
+* Pierre-Antoine Champin
 
