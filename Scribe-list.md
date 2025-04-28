@@ -18,4 +18,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Chris Needham
 * Hadrian Zbarcea
 * Benoit Alessandroni
-
+* Fred Gibson
