@@ -4,7 +4,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Dmitri Zagidulin
 * Laurens Debackere
 * Tobias Kaefer
-* Jesse Wright
 * Rui Zhao
 * Antoine Zimmermann
 * Jacopo Scazzosi
@@ -19,3 +18,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Hadrian Zbarcea
 * Benoit Alessandroni
 * Fred Gibson
+* Jesse Wright
