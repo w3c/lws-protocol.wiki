@@ -12,9 +12,9 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Ben De Meester
 * Eric Prud'hommeaux
 * Chris Needham
-* Hadrian Zbarcea
 * Benoit Alessandroni
 * Fred Gibson
 * Jesse Wright
 * Christoph Braun
 * Antoine Zimmermann
+* Hadrian Zbarcea
