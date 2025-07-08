@@ -1,5 +1,3 @@
-**Unless this notice is removed earlier, please allow until Monday June 16th for this page to be drafted**
-
 The goal of this page is to form a template for gathering information on prior art on a particular topic to guide the design of LWS. See [here](https://github.com/w3c/lws-protocol/issues/18) for a tracker of research topics and leads.
 
 Prior art SHOULD include:
