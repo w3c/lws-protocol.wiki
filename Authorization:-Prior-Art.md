@@ -25,13 +25,14 @@ Topic Lead: Wouter Termont
     - ID type: local user (+ organizational identifier??)
 
 - Group-based access control (User-defined/Custom permission combinations): No (or weak) pre-defined roles
-  - Mastodon: Different roles for user's *power level* and *post visibility*
-    - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy): Fixed roles
+  - Mastodon: Different models/permissions for user's *power level* and *post visibility*
+    - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy):
       - Group: Public, quiet public, followers, selected users
         - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
       - Permissions: Read post (and comment/reply)
+        - On mastodon, there is no real "comment" that is tight to a post; a "comment"/"reply" is a new post referencing the old post
       - ID type: global user name
-    - [Power level](https://docs.joinmastodon.org/entities/Role/): User-defined roles
+    - [Power level](https://docs.joinmastodon.org/entities/Role/): (for admins to manage the site)
       - Permissions: Management power, enabled features, etc
       - ID type: (site-)local user (in database)
   - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions): User-defined roles
