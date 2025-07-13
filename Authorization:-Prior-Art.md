@@ -17,7 +17,7 @@ Topic Lead: Wouter Termont
 
 ### Non-Solid systems
   
-- (Typical) Role-based (+ ID-specific) access control: Role == (Predefined) Permission combination; Group == filter of users
+- (Typical) Role-based access control: Role == (Predefined) Permission combination; Group == filter of users
   - [gDrive](https://support.google.com/a/users/answer/12380484?hl=en#access): Fixed roles
     - Groups: Public, my organization, selected users
     - Roles: Manager, content manager, contributor, commenter, viewer
