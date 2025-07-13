@@ -35,4 +35,9 @@ Topic Lead: Wouter Termont
     - Groups: Public, my organization, selected users
     - Roles: Manager, content manager, contributor, commenter, viewer
       - Permissions are more granular, but can't customize
-    - ID type: local user (+ organisation identifier??)
+    - ID type: local user (+ organizational identifier??)
+  - [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/en/files/sharing.html): User-defined roles
+    - Groups: Public, public with passkey, groups (+ circles), selected users
+    - Permission: read, download, write/edit, upload/create, re-sharing
+    - ID type: global user name (and local users)
+    - Special: Expiry date
