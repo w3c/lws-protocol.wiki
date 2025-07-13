@@ -17,25 +17,27 @@ Topic Lead: Wouter Termont
 
 ### Non-Solid systems
   
-- Role-based (+ ID-specific) permission: Role == Permission combination; Group == filter of users
+- (Typical) Role-based (+ ID-specific) access control: Role == (Predefined) Permission combination; Group == filter of users
+  - [gDrive](https://support.google.com/a/users/answer/12380484?hl=en#access): Fixed roles
+    - Groups: Public, my organization, selected users
+    - Roles: Manager, content manager, contributor, commenter, viewer
+      - Permissions are more granular, but can't customize
+    - ID type: local user (+ organizational identifier??)
+
+- Group-based access control (User-defined/Custom permission combinations): No (or weak) pre-defined roles
   - Mastodon: Different roles for user's *power level* and *post visibility*
     - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy): Fixed roles
       - Group: Public, quiet public, followers, selected users
         - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
       - Permissions: Read post (and comment/reply)
       - ID type: global user name
-    - [Power level](https://docs.joinmastodon.org/entities/Role/):
+    - [Power level](https://docs.joinmastodon.org/entities/Role/): User-defined roles
       - Permissions: Management power, enabled features, etc
       - ID type: (site-)local user (in database)
   - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions): User-defined roles
     - Groups: Public, with access token, authenticated users, authenticated users of the ecosystem (Hubzilla), same-site users, friends (you followed), selected users
     - Permissions: read specific resources, write specific resources, show aggregated content (on my place), comment, send PM, write description (metadata), admin
     - ID type: global user name
-  - [gDrive](https://support.google.com/a/users/answer/12380484?hl=en#access): Fixed roles
-    - Groups: Public, my organization, selected users
-    - Roles: Manager, content manager, contributor, commenter, viewer
-      - Permissions are more granular, but can't customize
-    - ID type: local user (+ organizational identifier??)
   - [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/en/files/sharing.html): User-defined roles
     - Groups: Public, public with passkey, groups (+ circles), selected users
     - Permission: read, download, write/edit, upload/create, re-sharing
