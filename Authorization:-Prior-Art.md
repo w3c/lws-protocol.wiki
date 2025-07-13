@@ -19,11 +19,15 @@ Topic Lead: Wouter Termont
   
 - Role-based (+ ID-specific) permission
   - Mastodon: Different roles for user's *power level* and *post visibility*
-    - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy): Public, quiet public, followers, selected users
-      - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
+    - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy)
+      - Roles: Public, quiet public, followers, selected users
+        - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
+      - Permissions: Read post (and comment/reply)
       - ID type: global user name
-    - [Power level](https://docs.joinmastodon.org/entities/Role/): Different roles (masks) for different user permissions (management, feature, etc), for the site/instance
-      - ID type: local user (in database)
-  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions): Public, with access token, authenticated users, authenticated users of the ecosystem (Hubzilla), same-site users, friends (you followed), selected users, nobody (except yourself)
+    - [Power level](https://docs.joinmastodon.org/entities/Role/):
+      - Roles: Management power, enabled features, etc
+      - ID type: (site-)local user (in database)
+  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions):
+    - Roles: Public, with access token, authenticated users, authenticated users of the ecosystem (Hubzilla), same-site users, friends (you followed), selected users, nobody (except yourself)
     - Permissions: read specific resources, write specific resources, show aggregated content (on my place), comment, send PM, write description (metadata), admin
     - ID type: global user name
