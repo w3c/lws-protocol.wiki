@@ -35,11 +35,11 @@ Topic Lead: Wouter Termont
     - [Power level](https://docs.joinmastodon.org/entities/Role/): (for admins to manage the site)
       - Permissions: Management power, enabled features, etc
       - ID type: (site-)local user (in database)
-  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions): User-defined roles
+  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions):
     - Groups: Public, with access token, authenticated users, authenticated users of the ecosystem (Hubzilla), same-site users, friends (you followed), selected users
     - Permissions: read specific resources, write specific resources, show aggregated content (on my place), comment, send PM, write description (metadata), admin
     - ID type: global user name
-  - [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/en/files/sharing.html): User-defined roles
+  - [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/en/files/sharing.html):
     - Groups: Public, public with passkey, groups (+ circles), selected users
     - Permission: read, download, write/edit, upload/create, re-sharing
     - ID type: global user name (and local users)
