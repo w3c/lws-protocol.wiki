@@ -17,11 +17,11 @@ Topic Lead: Wouter Termont
 
 ### Non-Solid systems
 
-- Role-based user permission (for admins to manage users)
+- Role-based user permission (for admins to manage users == users' power level)
   - [Mastodon](https://docs.joinmastodon.org/entities/Role/): Different roles (masks) for different user permissions (management, feature, etc)
     - ID type: local user (in database)
   
-- Role-based content/post/resource visibility (for users to manage contents)
+- Role-based (+ ID-specific) content/post/resource visibility (for users to manage contents)
   - [Mastodon](https://docs.joinmastodon.org/user/posting/#privacy): Public, quiet public, followers, selected users
-    - On the "reader"'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
+    - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
     - ID type: global user name
