@@ -27,7 +27,7 @@ Topic Lead: Wouter Termont
     - [Power level](https://docs.joinmastodon.org/entities/Role/):
       - Roles: Management power, enabled features, etc
       - ID type: (site-)local user (in database)
-  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions):
+  - [Hubzilla](https://hubzilla.org/help/member/member_guide#Permissions): Roles not fixed
     - Groups: Public, with access token, authenticated users, authenticated users of the ecosystem (Hubzilla), same-site users, friends (you followed), selected users, nobody (except yourself)
     - Permissions: read specific resources, write specific resources, show aggregated content (on my place), comment, send PM, write description (metadata), admin
     - ID type: global user name
