@@ -68,13 +68,6 @@ PREFIX ex: <http://www.example/ns/ex#>
   st:hasRootAssignment <https://storage.example/data/.shapetree#assignment1> ;
   st:focusNode <https://storage.example/data/projects/#collection> ;
   st:shape ex:DataCollectionShape .
-
-<#assignment2>
-  st:assigns ex:ProjectCollectionTree ;
-  st:manages <https://storage.example/data/projects/>
-  st:hasRootAssignment <https://storage.example/data/projects/.shapetree#assignment2> ;
-  st:focusNode <https://storage.example/data/projects/#collection> ;
-  st:shape ex:ProjectCollectionShape .
 ```
 
 ---
@@ -109,12 +102,30 @@ const bindingsStream = await myEngine.queryBindings(`
 });
 ```
 
-## Solid and Semantic Web-related Data Discovery Projects
+### SPARQL Endpoint
 
-### Solid Application Interoperability (Shape Trees)
- - 
+ - Publisher: w3c
+ - Link: https://www.w3.org/TR/sparql11-query/
 
-### Solid Type Index
- - 
+A SPARQL endpoint enables an entire server to function as a database with a robust query language. SPARQL endpoints have many well-tested implementations. While robust, SPARQL endpoints offload the requirement of search to the data owner. They also do not enable a global search, requiring the client to know the URI for the SPARQL endpoint ahead of time.
+
+```
+SELECT ?title
+WHERE
+{
+  <http://example.org/book/book1> <http://purl.org/dc/elements/1.1/title> ?title .
+}
+```
+
+### Linked Data Fragments
+
+ - Publisher: UGhent IDLab
+ - Link: https://linkeddatafragments.org/
+
+Linked Data Fragments were designed as an intermediary between a SPARQL endpoint and a full data dump, balancing processing requirements between the server and the 
 
 ### ESPRESSO
+
+### Searcher-Centric Search
+
+
