@@ -27,8 +27,10 @@ Topic Lead: Wouter Termont
 - Group-based access control (User-defined/Custom permission combinations): No (or weak) pre-defined roles
   - Mastodon: Different models/permissions for user's *power level* and *post visibility*
     - [Post visibility](https://docs.joinmastodon.org/user/posting/#privacy):
-      - Group: Public, quiet public, followers, selected users
-        - On the *reader*'s side, there is also a "site-only" feed option (to read only those posts made by users of the same site/instance)
+      - Group: Public, followers, selected users
+        - Additional handling on the *reader*'s side, based on the same permission:
+          - Other than "public", there is also "quiet public", which will not be loaded into reader's timestream
+          - Reader can filter "site-only" feed (to read only those posts made by users of the same site/instance)
       - Permissions: Read post (and comment/reply)
         - On mastodon, there is no real "comment" that is tight to a post; a "comment"/"reply" is a new post referencing the old post
       - ID type: global user name
