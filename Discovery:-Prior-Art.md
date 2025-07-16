@@ -2,7 +2,7 @@
 
 This document lists projects and academic works that define the prior art for data discovery pertinent to the Linked Web Storage protocol. Data discovery is the process by which clients (such as apps) can find relevant information, even information created by other clients.
 
-LWS at scale would be an ecosystem of billions of storage devices, each containing small slices of a global knowledge graph. A valuable feature of LWS should be the ability to find relevant information among this knowledge graph. But, all the world's data can not be physically loaded into a single client, so there should be a process by which a client can "discover" slices of the graph (under Solid's terminology, this would be called a "resource") that are pertinent to the application.
+LWS at scale would be an ecosystem of billions of storage devices, each containing small slices of a global knowledge graph. A valuable feature of LWS should be the ability to find relevant information among this knowledge graph. However, all the world's data cannot be physically loaded into a single client, so there should be a process by which a client can "discover" slices of the graph (under Solid's terminology, this would be called a "resource") that are pertinent to the application.
 
 ---
 
@@ -19,7 +19,7 @@ A few link-following discovery protocols have been proposed:
  - Publisher: Solid Community Group
  - Link: https://solid.github.io/type-indexes/
 
-The Solid Type Index declares that every WebID should contain a link to a "public type index" and a "private type index." These indices (example below) contain a list of "Type Registrations," each with a "forClass," defining the class of data contained in a resource, and an "instance," defining the instance itself.
+The Solid Type Index specifies that every WebID should contain links to both a "public type index" and a "private type index." These indices (example below) contain a list of "Type Registrations," each with a "forClass" attribute that defines the class of data contained in a resource, and an "instance" attribute that describes the instance itself.
 
 ```
 @prefix solid: <http://www.w3.org/ns/solid/terms#>.
@@ -39,7 +39,7 @@ The Solid Type Index declares that every WebID should contain a link to a "publi
   solid:instanceContainer </public/myBookmarks/>.
 ```
 
-When an application wants to find data of a particular class, it searches the type index for said class and fetches all instances associated with that registration.
+When an application wants to find data of a particular class, it searches the type index for that class and retrieves all instances associated with it.
 
 Every application must manually update the type index when data is added or removed.
 
@@ -74,7 +74,7 @@ PREFIX ex: <http://www.example/ns/ex#>
 
 ## Search
 
-Search protocols provide more complicated methods of discovering data. They are often less interested in finding the resources that potentially contain data and more interested in discovering data on a per-triple level.
+Search protocols offer more complex methods for discovering data. They are often less interested in finding the resources that potentially contain data and more interested in discovering data on a per-triple level.
 
 In the paper ["Triple Pattern Fragments: a Low-cost Knowledge Graph Interface for the Web"](https://linkeddatafragments.org/publications/jws2016.pdf), search-based data is defined on a spectrum from generic requests with high client cost and lower server cost to specific requests with low client costs and high server costs.
 
@@ -85,7 +85,7 @@ In the paper ["Triple Pattern Fragments: a Low-cost Knowledge Graph Interface fo
  - Publisher: UGhent IDLab
  - Link: https://comunica.dev/
 
-While not a protocol for search and data discovery itself, Comunica is a protocol-agnostic client-side tool for aggregating search results across many different search protocols. It accepts a SPARQL query as well as a list of data sources. Those data sources could be as simple as the URL for documents, or as complicated as a full SPARQL endpoint.
+While not a protocol for search and data discovery itself, Comunica is a protocol-agnostic client-side tool for aggregating search results across many different search protocols. It accepts both a SPARQL query and a list of data sources. Those data sources could be as simple as the URL for documents, or as complicated as a full SPARQL endpoint.
 
 ```typescript
 // Example of Comunica in Action
@@ -122,10 +122,22 @@ WHERE
  - Publisher: UGhent IDLab
  - Link: https://linkeddatafragments.org/
 
-Linked Data Fragments were designed as an intermediary between a SPARQL endpoint and a full data dump, balancing processing requirements between the server and the 
+Linked Data Fragments were designed as an intermediary between a SPARQL endpoint and a complete data dump, balancing processing requirements between the server and the client. SPARQL queries can be translated into simpler "triple patterns" that are less intensive on the server. The client can make multiple triple pattern requests to assemble the return value for the SPARQL request.
 
 ### ESPRESSO
 
+ - Publisher: Espresso Project
+ - Link: https://link.springer.com/article/10.1007/s41019-024-00263-w
+
+ESPRESSO is a framework that aims to perform a global search. Its goal is to find the location of data anywhere in the world, even if it can't be seen through link following. It achieves this in a federated manner. First, an application constructs a query and hands that query off to a GaianDB node. GaianDB is a peer-to-peer network, and the request propagates between every peer in the network, calling a search app (Coffee Filter) deployed with every existing Solid Pod. Coffee Filter uses metadata from the pod provider to retrieve the file addresses of resources relevant to the query. Currently, ESPRESSO employs a technique called "query flooding," where every Pod in existence is queried for every request. However, the team references future techniques that could reduce the workload of a query. 
+
+<img width="841" height="420" alt="image" src="https://github.com/user-attachments/assets/29f1eedb-51a8-442b-94e1-fbca8b07aa5a" />
+
 ### Searcher-Centric Search
+
+ - Publisher: Jackson Morgan
+ - Link: https://docs.google.com/presentation/d/1KXOGgT4NtHqlvuI3lZ8vKb6rQut2u6mD/edit?usp=sharing&ouid=114176645321964550648&rtpof=true&sd=true
+
+Searcher-Centric Search is another proposal for global query. It relies on pre-caching data in either a Private Index or a Public Index, depending on the access control rules attributed to a resource. The goal of Searcher-Centric Search is to reduce the number of network requests required by increasing the amount of duplicated and co-located data, thereby prioritizing query time over storage efficiency.
 
 
