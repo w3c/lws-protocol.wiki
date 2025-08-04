@@ -11,9 +11,10 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Christoph Braun
 * Jackson Morgan
 * Aaron Coburn
-* Laurens Debackere
 * Erich Bremer
 * Tobias Kaefer
 * Dmitri Zagidulin
 * Rui Zhao
 * Ben De Meester
+* Laurens Debackere
+
