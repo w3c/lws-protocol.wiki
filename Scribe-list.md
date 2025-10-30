@@ -2,7 +2,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 
 * Chris Needham
 * Benoit Alessandroni
-* Jesse Wright
 * Hadrian Zbarcea
 * Antoine Zimmermann
 * Christoph Braun
@@ -17,3 +16,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Eric Prud'hommeaux
 * Fred Gibson
 * Jackson Morgan
+* Jesse Wright
