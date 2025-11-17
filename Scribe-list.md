@@ -14,6 +14,7 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Pierre-Antoine Champin
 * Eric Prud'hommeaux
 * Fred Gibson
+* Ben Goering
 * Jackson Morgan
 * Jesse Wright
 * Aaron Coburn
