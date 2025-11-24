@@ -5,7 +5,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Hadrian Zbarcea
 * Antoine Zimmermann
 * Christoph Braun
-* Erich Bremer
 * Tobias Kaefer
 * Dmitri Zagidulin
 * Rui Zhao
@@ -18,3 +17,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Jackson Morgan
 * Jesse Wright
 * Aaron Coburn
+* Erich Bremer
