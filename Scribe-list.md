@@ -9,7 +9,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Dmitri Zagidulin
 * Rui Zhao
 * Ben Goering
-* Ben De Meester
 * Laurens Debackere
 * Eric Prud'hommeaux
 * Fred Gibson
@@ -18,3 +17,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Aaron Coburn
 * Erich Bremer
 * Pierre-Antoine Champin
+* Ben De Meester
