@@ -13,8 +13,8 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Fred Gibson
 * Jackson Morgan
 * Jesse Wright
-* Aaron Coburn
 * Erich Bremer
 * Pierre-Antoine Champin
 * Ben De Meester
 * Rui Zhao
+* Aaron Coburn
