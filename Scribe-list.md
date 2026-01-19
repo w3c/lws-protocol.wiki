@@ -18,3 +18,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Ben De Meester
 * Rui Zhao
 * Aaron Coburn
+* Luke Dary
+* Matthieu Bosquet
+
