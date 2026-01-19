@@ -3,7 +3,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Chris Needham
 * Benoit Alessandroni
 * Hadrian Zbarcea
-* Antoine Zimmermann
 * Christoph Braun
 * Tobias Kaefer
 * Dmitri Zagidulin
@@ -20,4 +19,5 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Aaron Coburn
 * Luke Dary
 * Matthieu Bosquet
+* Antoine Zimmermann
 
