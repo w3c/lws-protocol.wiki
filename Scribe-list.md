@@ -10,7 +10,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Eric Prud'hommeaux
 * Jackson Morgan
 * Jesse Wright
-* Erich Bremer
 * Pierre-Antoine Champin
 * Ben De Meester
 * Rui Zhao
@@ -20,4 +19,5 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Antoine Zimmermann
 * Christoph Braun
 * Fred Gibson
+* Erich Bremer
 
