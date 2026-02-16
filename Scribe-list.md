@@ -13,11 +13,11 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Pierre-Antoine Champin
 * Ben De Meester
 * Rui Zhao
-* Aaron Coburn
 * Luke Dary
 * Matthieu Bosquet
 * Antoine Zimmermann
 * Christoph Braun
 * Fred Gibson
 * Erich Bremer
+* Aaron Coburn
 
