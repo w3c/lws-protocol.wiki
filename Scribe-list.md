@@ -6,7 +6,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Tobias Kaefer
 * Dmitri Zagidulin
 * Ben Goering
-* Eric Prud'hommeaux
 * Jackson Morgan
 * Rui Zhao
 * Luke Dary
@@ -20,3 +19,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Laurens Debackere
 * Ben De Meester
 * Jesse Wright
+* Eric Prud'hommeaux
