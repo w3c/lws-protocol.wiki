@@ -21,3 +21,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * elf Pavlik
 * Luke Dary
 * Laurens Debackere
+* Jeremy Caine
