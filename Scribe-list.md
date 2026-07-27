@@ -11,7 +11,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Jesse Wright
 * Eric Prud'hommeaux
 * Antoine Zimmermann
-* elf Pavlik
 * Luke Dary
 * Laurens Debackere
 * Jeremy Caine
@@ -19,3 +18,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Fred Gibson
 * Wouter Termont
 * Erich Bremer
+* elf Pavlik
