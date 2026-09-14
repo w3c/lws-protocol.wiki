@@ -6,7 +6,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Rui Zhao
 * Matthieu Bosquet
 * Christoph Braun
-* Pierre-Antoine Champin
 * Ben De Meester
 * Jesse Wright
 * Eric Prud'hommeaux
@@ -19,3 +18,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Wouter Termont
 * Erich Bremer
 * elf Pavlik
+* Pierre-Antoine Champin
