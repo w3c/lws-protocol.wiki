@@ -10,7 +10,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Luke Dary
 * Laurens Debackere
 * Jeremy Caine
-* Aaron Coburn
 * Fred Gibson
 * Wouter Termont
 * Erich Bremer
@@ -19,3 +18,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Jesse Wright
 * Rui Zhao
 * Eric Prud'hommeaux
+* Aaron Coburn
