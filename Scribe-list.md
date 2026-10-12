@@ -19,3 +19,4 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Rui Zhao
 * Eric Prud'hommeaux
 * Aaron Coburn
+* Roberto Breitman
