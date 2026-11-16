@@ -4,7 +4,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Ben Goering
 * Jackson Morgan
 * Matthieu Bosquet
-* Christoph Braun
 * Ben De Meester
 * Antoine Zimmermann
 * Luke Dary
@@ -12,7 +11,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Fred Gibson
 * Wouter Termont
 * Erich Bremer
-* elf Pavlik
 * Pierre-Antoine Champin
 * Jesse Wright
 * Rui Zhao
@@ -20,4 +18,6 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Aaron Coburn
 * Roberto Breitman
 * Laurens Debackere
+* elf Pavlik
+* Christoph Braun
 
