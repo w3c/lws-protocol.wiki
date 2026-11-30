@@ -17,7 +17,7 @@ This is list of active members of the Linked Web Storage working group, used to 
 * Eric Prud'hommeaux
 * Aaron Coburn
 * Roberto Breitman
-* Laurens Debackere
 * elf Pavlik
 * Christoph Braun
+* Laurens Debackere
 
